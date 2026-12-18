@@ -1,0 +1,14 @@
+# Google Colab: mevcut CUDA uyumlu torch ve torchvision kurulumunu koruyun.
+# Deneyde gözlenen sürümler: torch 2.14.1+cu130, Python 3.13.16.
+torch
+torchvision
+medmnist==3.0.2
+numpy==2.4.6
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+statsmodels
+tqdm
+PyYAML
