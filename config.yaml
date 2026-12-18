@@ -1,0 +1,42 @@
+dataset: bloodmnist
+image_size: 28
+num_channels: 3
+num_classes: 8
+seeds:
+- 42
+- 123
+- 2024
+- 3407
+- 2026
+epochs: 30
+batch_size: 64
+learning_rate: 0.001
+optimizer: Adam
+loss_function: CrossEntropyLoss
+activation: ReLU
+augmentation: false
+model_selection: minimum_validation_loss
+cnn_parameters: 44556
+mlp_parameters: 44630
+parameter_difference_percent: 0.16608313134033575
+permutation:
+  fixed_per_seed: true
+  shared_across_splits: true
+  shared_across_rgb_channels: true
+experiments:
+- experiment: D1
+  model: CNN
+  data: Original
+  shuffled: false
+- experiment: D2
+  model: CNN
+  data: Shuffled
+  shuffled: true
+- experiment: D3
+  model: MLP
+  data: Original
+  shuffled: false
+- experiment: D4
+  model: MLP
+  data: Shuffled
+  shuffled: true
