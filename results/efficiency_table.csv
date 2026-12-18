@@ -1,0 +1,5 @@
+experiment,model,data,Parametre Sayısı,Eğitim Süresi (sn),En İyi Epoch
+D1,CNN,Original,44556,67.52 ± 3.74,29.60 ± 0.55
+D2,CNN,Shuffled,44556,85.95 ± 0.33,29.00 ± 1.00
+D3,MLP,Original,44630,56.40 ± 0.31,29.60 ± 0.89
+D4,MLP,Shuffled,44630,76.93 ± 0.92,27.80 ± 1.48

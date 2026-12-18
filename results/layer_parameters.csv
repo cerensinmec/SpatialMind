@@ -1,0 +1,9 @@
+Model,Katman,Katman Türü,Ağırlık,Bias,Toplam Parametre
+CNN,features.0,Conv2d,450,6,456
+CNN,features.3,Conv2d,2400,16,2416
+CNN,classifier.1,Linear,30720,120,30840
+CNN,classifier.3,Linear,10080,84,10164
+CNN,classifier.5,Linear,672,8,680
+MLP,network.1,Linear,42336,18,42354
+MLP,network.3,Linear,1512,84,1596
+MLP,network.5,Linear,672,8,680

@@ -1,0 +1,7 @@
+metric,comparison,statistic,p_value,significant
+accuracy,delta_cnn,0.0,0.0625,False
+accuracy,delta_mlp,4.0,0.4375,False
+accuracy,delta_difference,0.0,0.0625,False
+macro_f1,delta_cnn,0.0,0.0625,False
+macro_f1,delta_mlp,4.0,0.4375,False
+macro_f1,delta_difference,0.0,0.0625,False

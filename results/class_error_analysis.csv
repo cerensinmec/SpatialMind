@@ -1,0 +1,225 @@
+experiment,true_class,predicted_class,error_rate
+D1,basophil,eosinophil,0.007377049180327869
+D1,basophil,erythroblast,0.0
+D1,basophil,immature granulocytes,0.17786885245901637
+D1,basophil,lymphocyte,0.03442622950819672
+D1,basophil,monocyte,0.08852459016393442
+D1,basophil,neutrophil,0.001639344262295082
+D1,basophil,platelet,0.0
+D1,eosinophil,basophil,0.0035256410256410257
+D1,eosinophil,erythroblast,0.000641025641025641
+D1,eosinophil,immature granulocytes,0.009935897435897435
+D1,eosinophil,lymphocyte,0.0016025641025641025
+D1,eosinophil,monocyte,0.00673076923076923
+D1,eosinophil,neutrophil,0.011538461538461539
+D1,eosinophil,platelet,0.0
+D1,erythroblast,basophil,0.012218649517684886
+D1,erythroblast,eosinophil,0.0045016077170418
+D1,erythroblast,immature granulocytes,0.05144694533762058
+D1,erythroblast,lymphocyte,0.028938906752411574
+D1,erythroblast,monocyte,0.008360128617363344
+D1,erythroblast,neutrophil,0.02636655948553055
+D1,erythroblast,platelet,0.03536977491961414
+D1,immature granulocytes,basophil,0.06839378238341969
+D1,immature granulocytes,eosinophil,0.01070811744386874
+D1,immature granulocytes,erythroblast,0.01450777202072539
+D1,immature granulocytes,lymphocyte,0.03212435233160622
+D1,immature granulocytes,monocyte,0.09879101899827289
+D1,immature granulocytes,neutrophil,0.029360967184801377
+D1,immature granulocytes,platelet,0.0
+D1,lymphocyte,basophil,0.03950617283950618
+D1,lymphocyte,eosinophil,0.000823045267489712
+D1,lymphocyte,erythroblast,0.026337448559670785
+D1,lymphocyte,immature granulocytes,0.07407407407407407
+D1,lymphocyte,monocyte,0.00411522633744856
+D1,lymphocyte,neutrophil,0.00411522633744856
+D1,lymphocyte,platelet,0.0
+D1,monocyte,basophil,0.06549295774647887
+D1,monocyte,eosinophil,0.0035211267605633804
+D1,monocyte,erythroblast,0.004225352112676056
+D1,monocyte,immature granulocytes,0.2563380281690141
+D1,monocyte,lymphocyte,0.009154929577464789
+D1,monocyte,neutrophil,0.0176056338028169
+D1,monocyte,platelet,0.0
+D1,neutrophil,basophil,0.0
+D1,neutrophil,eosinophil,0.016516516516516516
+D1,neutrophil,erythroblast,0.008108108108108109
+D1,neutrophil,immature granulocytes,0.02882882882882883
+D1,neutrophil,lymphocyte,0.0012012012012012011
+D1,neutrophil,monocyte,0.0078078078078078084
+D1,neutrophil,platelet,0.0
+D1,platelet,basophil,0.0
+D1,platelet,eosinophil,0.0
+D1,platelet,erythroblast,0.008936170212765958
+D1,platelet,immature granulocytes,0.0
+D1,platelet,lymphocyte,0.0
+D1,platelet,monocyte,0.0
+D1,platelet,neutrophil,0.0
+D2,basophil,eosinophil,0.018032786885245903
+D2,basophil,erythroblast,0.0
+D2,basophil,immature granulocytes,0.31311475409836065
+D2,basophil,lymphocyte,0.033606557377049186
+D2,basophil,monocyte,0.04754098360655738
+D2,basophil,neutrophil,0.0
+D2,basophil,platelet,0.0
+D2,eosinophil,basophil,0.0035256410256410257
+D2,eosinophil,erythroblast,0.000641025641025641
+D2,eosinophil,immature granulocytes,0.035576923076923075
+D2,eosinophil,lymphocyte,0.002884615384615384
+D2,eosinophil,monocyte,0.01314102564102564
+D2,eosinophil,neutrophil,0.038141025641025644
+D2,eosinophil,platelet,0.0
+D2,erythroblast,basophil,0.03665594855305466
+D2,erythroblast,eosinophil,0.0019292604501607719
+D2,erythroblast,immature granulocytes,0.07138263665594854
+D2,erythroblast,lymphocyte,0.0784565916398714
+D2,erythroblast,monocyte,0.00964630225080386
+D2,erythroblast,neutrophil,0.05980707395498393
+D2,erythroblast,platelet,0.015434083601286175
+D2,immature granulocytes,basophil,0.09671848013816926
+D2,immature granulocytes,eosinophil,0.055267702936096716
+D2,immature granulocytes,erythroblast,0.0055267702936096725
+D2,immature granulocytes,lymphocyte,0.025215889464594125
+D2,immature granulocytes,monocyte,0.07495682210708118
+D2,immature granulocytes,neutrophil,0.06321243523316063
+D2,immature granulocytes,platelet,0.0
+D2,lymphocyte,basophil,0.05267489711934157
+D2,lymphocyte,eosinophil,0.001646090534979424
+D2,lymphocyte,erythroblast,0.0411522633744856
+D2,lymphocyte,immature granulocytes,0.13333333333333336
+D2,lymphocyte,monocyte,0.005761316872427984
+D2,lymphocyte,neutrophil,0.02880658436213992
+D2,lymphocyte,platelet,0.0
+D2,monocyte,basophil,0.054225352112676053
+D2,monocyte,eosinophil,0.02394366197183099
+D2,monocyte,erythroblast,0.0014084507042253522
+D2,monocyte,immature granulocytes,0.3492957746478873
+D2,monocyte,lymphocyte,0.0028169014084507044
+D2,monocyte,neutrophil,0.020422535211267606
+D2,monocyte,platelet,0.0
+D2,neutrophil,basophil,0.0
+D2,neutrophil,eosinophil,0.06396396396396398
+D2,neutrophil,erythroblast,0.018318318318318316
+D2,neutrophil,immature granulocytes,0.05735735735735735
+D2,neutrophil,lymphocyte,0.004804804804804805
+D2,neutrophil,monocyte,0.006006006006006007
+D2,neutrophil,platelet,0.0
+D2,platelet,basophil,0.0
+D2,platelet,eosinophil,0.0
+D2,platelet,erythroblast,0.01957446808510638
+D2,platelet,immature granulocytes,0.0
+D2,platelet,lymphocyte,0.0
+D2,platelet,monocyte,0.0
+D2,platelet,neutrophil,0.0
+D3,basophil,eosinophil,0.013934426229508199
+D3,basophil,erythroblast,0.000819672131147541
+D3,basophil,immature granulocytes,0.2754098360655738
+D3,basophil,lymphocyte,0.03524590163934426
+D3,basophil,monocyte,0.07131147540983607
+D3,basophil,neutrophil,0.001639344262295082
+D3,basophil,platelet,0.0
+D3,eosinophil,basophil,0.001282051282051282
+D3,eosinophil,erythroblast,0.0009615384615384616
+D3,eosinophil,immature granulocytes,0.016025641025641028
+D3,eosinophil,lymphocyte,0.0019230769230769232
+D3,eosinophil,monocyte,0.006089743589743589
+D3,eosinophil,neutrophil,0.03141025641025641
+D3,eosinophil,platelet,0.0
+D3,erythroblast,basophil,0.015434083601286175
+D3,erythroblast,eosinophil,0.002572347266881029
+D3,erythroblast,immature granulocytes,0.04372990353697749
+D3,erythroblast,lymphocyte,0.059807073954983914
+D3,erythroblast,monocyte,0.012218649517684888
+D3,erythroblast,neutrophil,0.03794212218649518
+D3,erythroblast,platelet,0.03215434083601286
+D3,immature granulocytes,basophil,0.08773747841105355
+D3,immature granulocytes,eosinophil,0.04041450777202073
+D3,immature granulocytes,erythroblast,0.008635578583765114
+D3,immature granulocytes,lymphocyte,0.02832469775474957
+D3,immature granulocytes,monocyte,0.10189982728842832
+D3,immature granulocytes,neutrophil,0.06217616580310882
+D3,immature granulocytes,platelet,0.0
+D3,lymphocyte,basophil,0.02880658436213992
+D3,lymphocyte,eosinophil,0.001646090534979424
+D3,lymphocyte,erythroblast,0.07654320987654321
+D3,lymphocyte,immature granulocytes,0.1292181069958848
+D3,lymphocyte,monocyte,0.005761316872427985
+D3,lymphocyte,neutrophil,0.022222222222222223
+D3,lymphocyte,platelet,0.0024691358024691358
+D3,monocyte,basophil,0.06408450704225352
+D3,monocyte,eosinophil,0.02676056338028169
+D3,monocyte,erythroblast,0.006338028169014085
+D3,monocyte,immature granulocytes,0.4056338028169014
+D3,monocyte,lymphocyte,0.004225352112676056
+D3,monocyte,neutrophil,0.019014084507042252
+D3,monocyte,platelet,0.0
+D3,neutrophil,basophil,0.0009009009009009009
+D3,neutrophil,eosinophil,0.03753753753753754
+D3,neutrophil,erythroblast,0.015615615615615617
+D3,neutrophil,immature granulocytes,0.044444444444444446
+D3,neutrophil,lymphocyte,0.002702702702702703
+D3,neutrophil,monocyte,0.008108108108108109
+D3,neutrophil,platelet,0.0027027027027027024
+D3,platelet,basophil,0.0
+D3,platelet,eosinophil,0.0
+D3,platelet,erythroblast,0.018723404255319147
+D3,platelet,immature granulocytes,0.0
+D3,platelet,lymphocyte,0.0
+D3,platelet,monocyte,0.0
+D3,platelet,neutrophil,0.0
+D4,basophil,eosinophil,0.014754098360655738
+D4,basophil,erythroblast,0.0
+D4,basophil,immature granulocytes,0.2819672131147541
+D4,basophil,lymphocyte,0.036885245901639344
+D4,basophil,monocyte,0.0721311475409836
+D4,basophil,neutrophil,0.004918032786885246
+D4,basophil,platelet,0.0
+D4,eosinophil,basophil,0.000641025641025641
+D4,eosinophil,erythroblast,0.0009615384615384616
+D4,eosinophil,immature granulocytes,0.015064102564102566
+D4,eosinophil,lymphocyte,0.003205128205128205
+D4,eosinophil,monocyte,0.004807692307692308
+D4,eosinophil,neutrophil,0.028846153846153844
+D4,eosinophil,platelet,0.0
+D4,erythroblast,basophil,0.009646302250803858
+D4,erythroblast,eosinophil,0.002572347266881029
+D4,erythroblast,immature granulocytes,0.05273311897106109
+D4,erythroblast,lymphocyte,0.043086816720257236
+D4,erythroblast,monocyte,0.010932475884244373
+D4,erythroblast,neutrophil,0.033440514469453377
+D4,erythroblast,platelet,0.042443729903536974
+D4,immature granulocytes,basophil,0.06493955094991365
+D4,immature granulocytes,eosinophil,0.036269430051813475
+D4,immature granulocytes,erythroblast,0.011744386873920553
+D4,immature granulocytes,lymphocyte,0.03177892918825561
+D4,immature granulocytes,monocyte,0.11364421416234886
+D4,immature granulocytes,neutrophil,0.07081174438687392
+D4,immature granulocytes,platelet,0.0003454231433506045
+D4,lymphocyte,basophil,0.023045267489711935
+D4,lymphocyte,eosinophil,0.001646090534979424
+D4,lymphocyte,erythroblast,0.06502057613168724
+D4,lymphocyte,immature granulocytes,0.10534979423868311
+D4,lymphocyte,monocyte,0.007407407407407407
+D4,lymphocyte,neutrophil,0.018106995884773665
+D4,lymphocyte,platelet,0.0
+D4,monocyte,basophil,0.03380281690140845
+D4,monocyte,eosinophil,0.011971830985915494
+D4,monocyte,erythroblast,0.004929577464788733
+D4,monocyte,immature granulocytes,0.3647887323943662
+D4,monocyte,lymphocyte,0.007042253521126761
+D4,monocyte,neutrophil,0.019014084507042252
+D4,monocyte,platelet,0.0
+D4,neutrophil,basophil,0.0012012012012012011
+D4,neutrophil,eosinophil,0.028228228228228226
+D4,neutrophil,erythroblast,0.02012012012012012
+D4,neutrophil,immature granulocytes,0.039339339339339335
+D4,neutrophil,lymphocyte,0.0036036036036036037
+D4,neutrophil,monocyte,0.006606606606606608
+D4,neutrophil,platelet,0.0024024024024024023
+D4,platelet,basophil,0.0
+D4,platelet,eosinophil,0.0
+D4,platelet,erythroblast,0.011063829787234043
+D4,platelet,immature granulocytes,0.0
+D4,platelet,lymphocyte,0.0
+D4,platelet,monocyte,0.0
+D4,platelet,neutrophil,0.0
